@@ -1,2 +1,2 @@
-# Sanbercode_AutomationAPI_SitiNabilaAB
-Tugas 18 - Sanbercode
+# Tugas 18 - Sanbercode
+Buatlah automation API menggunakan cypress pada website https://reqres.in/
